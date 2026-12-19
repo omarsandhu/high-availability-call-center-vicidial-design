@@ -2,27 +2,27 @@
 
 ## Overview
 
-This project documents a networking lab/design for a call-center environment using Vicidial. The goal is to explore how the network and supporting services can remain available through component failures while separating administrative, server, voice, and agent traffic.
+This project documents a networking deployment for a call-center environment using Vicidial. It covers the network and supporting services for availability and separation of administrative, server, voice, and agent traffic.
 
-**Current status:** This repository contains an initial design brief only. No topology has been deployed or tested, and no production configuration is provided.
+**Deployment status:** The project owner reports that the system is deployed and tested. Detailed topology, environment specifics, and test evidence have not yet been documented in this repository.
 
-## Conceptual areas to develop
+## System areas
 
-- Redundant WAN and edge connectivity, with documented failover behavior.
+- WAN and edge connectivity, including failover behavior.
 - Firewalling and separate network segments for management, servers, voice, and agent workstations.
-- Resilient Vicidial application and database services, with backup and recovery planning.
-- SIP trunk/provider connectivity and monitoring for service health.
-- Observability, change tracking, and repeatable lab validation.
+- Vicidial application and database services, with backup and recovery.
+- SIP trunk/provider connectivity and service-health monitoring.
+- Observability, change tracking, and validation procedures.
 
-These are design topics, not a claim that the components are implemented. The final architecture should be adapted to the chosen lab environment and service-provider requirements.
+Repository documentation should be updated with the actual deployed architecture and test results; the descriptions above are not a substitute for that evidence.
 
-## Planned project materials
+## Documentation to add
 
-- Logical network diagram and traffic-flow notes.
-- Example addressing and segmentation plan using reserved, non-production ranges.
-- Lab bill of materials and deployment notes.
+- As-built logical network diagram and traffic-flow notes.
+- Addressing and segmentation plan with sensitive details removed.
+- Deployment notes and relevant hardware/software versions.
 - Backup, restore, and failover test procedures with recorded results.
 
 ## Security and privacy
 
-Use synthetic call records and test accounts only. Never publish credentials, public IPs exposing a lab, customer/agent personal information, or provider secrets. Restrict management access, keep systems patched, use least privilege, protect backups, and validate signaling/media security where supported. Any real deployment must be reviewed for local telecom, privacy, consent, and retention requirements.
+Do not publish credentials, exposed public IPs, customer/agent personal information, or provider secrets. Restrict management access, keep systems patched, use least privilege, protect backups, and validate signaling/media security where supported. Review real deployments for applicable telecom, privacy, consent, and retention requirements.
